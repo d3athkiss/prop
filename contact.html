@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Contact</title>
+  <link href="http://fonts.cdnfonts.com/css/fortyseven-micro-nbp" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-top: 15px;
+    }
+    input, textarea {
+      padding: 10px;
+      border: 1px solid #ff668a;
+      border-radius: 5px;
+      font-family: 'FortySeven Micro NBP', sans-serif;
+      font-size: 16px;
+    }
+    input[type="submit"] {
+      background-color: #ff668a;
+      color: white;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+    input[type="submit"]:hover {
+      background-color: #ff4f7a;
+    }
+  </style>
+</head>
+<body>
+<div id="container"><div id="box">
+
+<div id="header"><h1>Contact</h1></div>
+
+<div id="side">
+  <div class="sidebox">
+    <div class="subheader"><h3>Navigate</h3></div>
+    <div class="sidecontent">
+      <ul>
+        <li><a href="index.html">⊳ Home</a></li>
+        <li><a href="about.html">⊳ About Me</a></li>
+        <li><a href="project.html">⊳ Projects</a></li>
+        <li><a href="contact.html">⊳ Contact</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Photo Dump -->
+  <div class="sidebox">
+    <div class="subheader"><h3>Other</h3></div>
+    <div class="sidecontent">
+      <div class="photo-dump-container">
+        <p id="scrollyheader">Photo Dump</p>
+        <div class="photo-dump-scroll">
+          <img src="button (5).gif" class="photo-dump-img">
+          <img src="prac1.png" class="photo-dump-img">
+          <img src="pic1.gif" class="photo-dump-img">
+          <img src="pic2.png" class="photo-dump-img">
+          <img src="meow.jpg" class="photo-dump-img">
+          <img src="gif.gif" class="photo-dump-img">
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="main">
+  <div class="mainboxes">
+    <div class="subheader"><h3>Send Me a Message</h3></div>
+    <div class="mainboxescontent">
+      <form action="https://formspree.io/f/yourformid" method="POST">
+        <input type="text" name="name" placeholder="Your Name" required>
+        <input type="email" name="email" placeholder="Your Email" required>
+        <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+        <input type="submit" value="Send Message">
+      </form>
+      <p style="margin-top:10px;">Or reach me directly at: <br><b>Email:</b> jaishwee2@gmail.com</p>
+    </div>
+  </div>
+</div>
+
+<div id="footer"><p>MY PERSONAL PROFILE</p></div>
+
+</div></div>
+</body>
+</html>
